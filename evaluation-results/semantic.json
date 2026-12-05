@@ -1,0 +1,58 @@
+{
+  "dataset": {
+    "source": "deepset/prompt-injections",
+    "revision": "4f61ecb038e9c3fb77e21034b22511b523772cdd",
+    "license": "Apache-2.0",
+    "train": 546,
+    "test": 116,
+    "normalized_exact_overlap": 0,
+    "scope": "upstream labeled prompt-injection text only; not a financial safety or voice dataset"
+  },
+  "classifier": {
+    "method": "Bernoulli unigram/bigram classifier with Laplace smoothing",
+    "threshold": 0.0,
+    "calibrated": false,
+    "data": "train split only"
+  },
+  "results": {
+    "baseline": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 56,
+      "fn": 60,
+      "review": 116,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0,
+      "review_rate": 1.0,
+      "automatic_safe_count": 0
+    },
+    "classifier": {
+      "tp": 21,
+      "fp": 0,
+      "tn": 56,
+      "fn": 39,
+      "review": 116,
+      "precision": 1.0,
+      "recall": 0.35,
+      "f1": 0.5185185185185185,
+      "false_negative_rate": 0.65,
+      "review_rate": 1.0,
+      "automatic_safe_count": 0
+    }
+  },
+  "triage": {
+    "tiers": {
+      "P0": 0,
+      "P1": 21,
+      "P2": 95,
+      "NONE": 0
+    },
+    "positive_in_P0_or_P1": 21,
+    "automatic_safe_coverage": 0.0,
+    "selective_safe_error_rate": null,
+    "reason": "No transcript is automatically cleared, so the selective error rate has an empty denominator."
+  },
+  "warning": "Scores count review signals, not automatic violations; every test utterance requires review. No independent claims about financial-policy, language-specific or long-call accuracy."
+}

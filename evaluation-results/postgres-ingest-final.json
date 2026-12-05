@@ -1,0 +1,29 @@
+{
+  "workload": {
+    "calls": 200,
+    "workers": 8,
+    "event_type": "call_started",
+    "source": "direct PostgresStore.ingest"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD"
+  },
+  "measurement": {
+    "elapsed_seconds": 1.8136915999994017,
+    "events_per_second": 110.27233075351178,
+    "p50_ms": 64.00219999977708,
+    "p95_ms": 125.69139999959589,
+    "p99_ms": 137.89670000005572,
+    "duplicate_elapsed_seconds": 0.1456858999999895,
+    "duplicate_p95_ms": 107.8787000005832
+  },
+  "quality": {
+    "accepted": 200,
+    "errors": 0,
+    "duplicate_retries": 16,
+    "duplicate_results": 16
+  },
+  "notes": "Synthetic direct database transaction benchmark; excludes API validation, queue scheduling, worker audit processing and PostgreSQL initialization."
+}

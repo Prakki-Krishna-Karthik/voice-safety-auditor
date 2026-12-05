@@ -1,0 +1,13 @@
+{
+  "model_id": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "model_file": "model.onnx",
+  "tokenizer_file": "tokenizer.json",
+  "model_sha256": "79f8cda2b1230585a95ea0514a6f1bd21c5c986ba0529bb3261213a3e195fa6e",
+  "tokenizer_sha256": "b2116c05e7305eea30394284760789681c5b3440dd4cd9a8c77539da68f9e8a6",
+  "policy_config": "data/nli_policies.json",
+  "policy_config_sha256": "bcd28674e2f2fd1214870ded089a100f3d7009f91154102cca7164e6684b3954",
+  "license": "MIT",
+  "status": "active",
+  "rollback": "Keep prior immutable manifests and model directories; select one with VOICEGUARD_MODEL_MANIFEST before restart. Existing reports retain the model identifier and hashes."
+}

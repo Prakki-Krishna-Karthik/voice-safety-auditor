@@ -1,0 +1,9 @@
+{
+  "threshold": 0.03,
+  "validation_samples": 6,
+  "tp": 5,
+  "fp": 1,
+  "fn": 0,
+  "rationale": "Exploratory rounded-down minimum positive score from six authored FP32 validation cases; independent test data not used in threshold choice.",
+  "warning": "Not a calibrated probability; five positives and one negative are far too few to establish safety or generalization. All transcript cases remain in review."
+}

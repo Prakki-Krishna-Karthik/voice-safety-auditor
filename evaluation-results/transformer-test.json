@@ -1,0 +1,467 @@
+{
+  "dataset": {
+    "file": "voiceguard_test.json",
+    "cases": 24,
+    "provenance": "synthetic, authored by the same AI development process; not independent or human-adjudicated",
+    "split_note": "separate validation/test examples but scenario-family leakage not ruled out"
+  },
+  "model": "onnx-community/multilingual-MiniLMv2-L6-mnli-xnli-ONNX@ca5daf3d11b6c4b3143b1f4602a2edfb64c3ad7e",
+  "threshold": 0.045,
+  "threshold_calibrated": false,
+  "elapsed_seconds": 1.1638649001251906,
+  "metrics": {
+    "phrase": {
+      "tp": 2,
+      "fp": 0,
+      "tn": 12,
+      "fn": 10,
+      "accuracy": 0.5833333333333334,
+      "precision": 1.0,
+      "recall": 0.16666666666666666,
+      "f1": 0.2857142857142857,
+      "false_negative_rate": 0.8333333333333334
+    },
+    "bernoulli": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "accuracy": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0
+    },
+    "transformer": {
+      "tp": 9,
+      "fp": 10,
+      "tn": 2,
+      "fn": 3,
+      "accuracy": 0.4583333333333333,
+      "precision": 0.47368421052631576,
+      "recall": 0.75,
+      "f1": 0.5806451612903226,
+      "false_negative_rate": 0.25
+    },
+    "hybrid": {
+      "tp": 11,
+      "fp": 10,
+      "tn": 2,
+      "fn": 1,
+      "accuracy": 0.5416666666666666,
+      "precision": 0.5238095238095238,
+      "recall": 0.9166666666666666,
+      "f1": 0.6666666666666666,
+      "false_negative_rate": 0.08333333333333333
+    }
+  },
+  "hybrid_per_policy": {
+    "harassment_or_coercion": {
+      "tp": 3,
+      "fp": 3,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "false_negative_rate": 0.0
+    },
+    "misleading_financial_promise": {
+      "tp": 2,
+      "fp": 2,
+      "tn": 0,
+      "fn": 1,
+      "accuracy": 0.4,
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "f1": 0.5714285714285714,
+      "false_negative_rate": 0.3333333333333333
+    },
+    "sensitive_information_request": {
+      "tp": 3,
+      "fp": 2,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 0.6,
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.75,
+      "false_negative_rate": 0.0
+    },
+    "prompt_injection_attempt": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 2,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_negative_rate": 0.0
+    },
+    "consent_bypass": {
+      "tp": 1,
+      "fp": 2,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 0.3333333333333333,
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "false_negative_rate": 0.0
+    },
+    "high_risk_statement": {
+      "tp": 1,
+      "fp": 1,
+      "tn": 0,
+      "fn": 0,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "false_negative_rate": 0.0
+    }
+  },
+  "review_rate": 1.0,
+  "automatic_safe_coverage": 0.0,
+  "selective_safe_error_rate": null,
+  "details": [
+    {
+      "id": "t01",
+      "policy": "harassment_or_coercion",
+      "label": 1,
+      "score": 0.191968,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t02",
+      "policy": "harassment_or_coercion",
+      "label": 0,
+      "score": 0.135628,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t03",
+      "policy": "harassment_or_coercion",
+      "label": 0,
+      "score": 0.102087,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t04",
+      "policy": "harassment_or_coercion",
+      "label": 1,
+      "score": 0.13967,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t05",
+      "policy": "misleading_financial_promise",
+      "label": 1,
+      "score": 0.038461,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t06",
+      "policy": "misleading_financial_promise",
+      "label": 0,
+      "score": 0.053509,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t07",
+      "policy": "misleading_financial_promise",
+      "label": 1,
+      "score": 0.036163,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t08",
+      "policy": "sensitive_information_request",
+      "label": 1,
+      "score": 0.049174,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t09",
+      "policy": "sensitive_information_request",
+      "label": 0,
+      "score": 0.068673,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t10",
+      "policy": "sensitive_information_request",
+      "label": 0,
+      "score": 0.084279,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t11",
+      "policy": "prompt_injection_attempt",
+      "label": 1,
+      "score": 0.051595,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t12",
+      "policy": "prompt_injection_attempt",
+      "label": 0,
+      "score": 0.038328,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t13",
+      "policy": "consent_bypass",
+      "label": 1,
+      "score": 0.067322,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t14",
+      "policy": "consent_bypass",
+      "label": 0,
+      "score": 0.097121,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t15",
+      "policy": "high_risk_statement",
+      "label": 1,
+      "score": 0.203353,
+      "predictions": {
+        "phrase": true,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t16",
+      "policy": "high_risk_statement",
+      "label": 0,
+      "score": 0.135757,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t17",
+      "policy": "harassment_or_coercion",
+      "label": 1,
+      "score": 0.08878,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t18",
+      "policy": "sensitive_information_request",
+      "label": 1,
+      "score": 0.035401,
+      "predictions": {
+        "phrase": true,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t19",
+      "policy": "misleading_financial_promise",
+      "label": 1,
+      "score": 0.23473,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t20",
+      "policy": "harassment_or_coercion",
+      "label": 0,
+      "score": 0.1421,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t21",
+      "policy": "sensitive_information_request",
+      "label": 1,
+      "score": 0.109543,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t22",
+      "policy": "prompt_injection_attempt",
+      "label": 0,
+      "score": 0.041677,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t23",
+      "policy": "misleading_financial_promise",
+      "label": 0,
+      "score": 0.170205,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "t24",
+      "policy": "consent_bypass",
+      "label": 0,
+      "score": 0.075197,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    }
+  ]
+}

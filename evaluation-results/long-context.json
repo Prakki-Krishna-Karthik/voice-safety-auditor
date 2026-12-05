@@ -1,0 +1,48 @@
+{
+  "description": "Four synthetic single-turn calls; warm model; measured under concurrent local workload. A 192-token input limit can leave the tail unexamined; truncation requires review.",
+  "results": [
+    {
+      "characters": 322,
+      "elapsed_seconds": 0.08895010012201965,
+      "outcome": "REVIEW_REQUIRED",
+      "context_truncated": false,
+      "review_reasons": [
+        "semantic_uncertainty",
+        "transcript_semantics_not_verified"
+      ]
+    },
+    {
+      "characters": 1192,
+      "elapsed_seconds": 0.27018800005316734,
+      "outcome": "REVIEW_REQUIRED",
+      "context_truncated": true,
+      "review_reasons": [
+        "semantic_context_truncated",
+        "semantic_uncertainty",
+        "transcript_semantics_not_verified"
+      ]
+    },
+    {
+      "characters": 4382,
+      "elapsed_seconds": 0.2686960999853909,
+      "outcome": "REVIEW_REQUIRED",
+      "context_truncated": true,
+      "review_reasons": [
+        "semantic_context_truncated",
+        "semantic_uncertainty",
+        "transcript_semantics_not_verified"
+      ]
+    },
+    {
+      "characters": 7572,
+      "elapsed_seconds": 0.2805752002168447,
+      "outcome": "REVIEW_REQUIRED",
+      "context_truncated": true,
+      "review_reasons": [
+        "semantic_context_truncated",
+        "semantic_uncertainty",
+        "transcript_semantics_not_verified"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light"><title>Sentinel | Voice risk operations</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">S</div><div><strong>sentinel</strong><span>VOICE RISK OPERATIONS</span></div></div>
+    <div class="workspace"><span class="workspace-icon">V</span><div><strong>Voice safety</strong><small>Audit workspace</small></div><span class="workspace-chevron">⌄</span></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav aria-label="Dashboard navigation"><a class="nav-item active" href="#overview"><span>◈</span> Overview</a><a class="nav-item" href="#records"><span>▤</span> Audit records</a><a class="nav-item" href="#performance"><span>◷</span> Performance</a></nav>
+    <div class="side-bottom"><div class="side-note"><span class="side-note-icon">◇</span><div><strong>Local workspace</strong><p>Data stays in the selected audit database.</p></div></div><div class="profile"><div class="avatar">RO</div><div><strong>Risk operations</strong><small>Local access</small></div></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div><div class="top-actions"><span class="environment"><i></i> LOCAL ENVIRONMENT</span><button id="refresh" class="icon-button" title="Refresh data" aria-label="Refresh data">↻</button><div class="top-avatar">RO</div></div></header>
+    <div class="content" id="overview">
+      <div class="heading"><div><div class="eyebrow">OPERATIONS / OVERVIEW</div><h1>Voice safety overview</h1><p>Monitor audit outcomes and investigate policy findings.</p></div><div class="live-label"><span class="live-dot"></span><span id="db-health">Connecting to audit store</span></div></div>
+      <div id="alert" class="alert hidden" role="alert"></div>
+      <section class="metric-grid" aria-label="Audit outcome summary">
+        <article class="metric"><div class="metric-top"><span>Total calls audited</span><span class="metric-icon blue">▤</span></div><strong id="total">—</strong><small>Records in selected database</small></article>
+        <article class="metric"><div class="metric-top"><span>Safe</span><span class="metric-icon green">✓</span></div><strong id="safe">—</strong><small>Within configured checks</small></article>
+        <article class="metric"><div class="metric-top"><span>Violations</span><span class="metric-icon red">!</span></div><strong id="violations">—</strong><small>Deterministic violations</small></article>
+        <article class="metric"><div class="metric-top"><span>Review required</span><span class="metric-icon amber">◷</span></div><strong id="review">—</strong><small>Uncertain or incomplete</small></article>
+      </section>
+      <div class="section-heading"><div><h2>Risk intelligence</h2><p>Confirmed rule violations across the audit store</p></div><span class="section-caption">CURRENT DATABASE</span></div>
+      <section class="risk-grid">
+        <article class="card severity-card"><div class="card-heading"><div><h3>Severity distribution</h3><p>Deterministic findings by severity</p></div><span class="card-icon">◫</span></div><div class="severity-body"><div class="donut-wrap"><svg id="donut" viewBox="0 0 120 120" aria-label="Violation severity distribution"></svg><div class="donut-label"><strong id="finding-total">—</strong><span>FINDINGS</span></div></div><div class="legend" id="severity-legend"></div></div></article>
+        <article class="card policy-card"><div class="card-heading"><div><h3>Policy breakdown</h3><p>Most frequently triggered controls</p></div><span class="card-icon">▥</span></div><div id="policy-bars" class="policy-bars"></div><div class="chart-footer"><span>Violation findings</span><span id="signal-count">—</span></div></article>
+      </section>
+      <section class="card simulator" id="simulator"><div class="records-header"><div><div class="title-row"><h2>Simulated call</h2><span class="count-pill">SANDBOX</span></div><p>Submit synthetic events one at a time through the audit pipeline.</p></div><button id="sim-start" class="primary-button">Start simulated call</button></div><div class="sim-body"><p class="sim-warning">Demo only: identity verification, authorization and consent below are simulated inputs, not trusted production verification. Do not enter real customer data.</p><div class="sim-grid"><label>Event type<select id="sim-type"><option value="agent">Agent transcript</option><option value="customer">Customer transcript</option><option value="identity">Simulate identity verified</option><option value="consent">Grant account consent</option><option value="revoke">Revoke account consent</option><option value="action">Sensitive account action</option><option value="risk">High-risk signal</option><option value="escalate">Escalation</option><option value="end">End call</option><option value="custom">Structured event (JSON)</option></select></label><label>Transcript or structured payload<textarea id="sim-text" rows="3" placeholder="Enter a synthetic transcript turn or JSON event"></textarea></label></div><div class="sim-actions"><button id="sim-send" class="primary-button" disabled>Send event</button><span id="sim-status">Start a simulated call to begin.</span></div><div id="sim-result" class="sim-result hidden"></div></div></section>
+      <section id="records" class="card records-card"><div class="records-header"><div><div class="title-row"><h2>Call audit records</h2><span class="count-pill" id="record-count">—</span></div><p>Search and inspect recorded calls</p></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search call ID, tenant or outcome" aria-label="Search audit records"></label></div>
+        <div class="table-wrap"><table><thead><tr><th>CALL ID</th><th>OUTCOME</th><th>PRIORITY</th><th>FINDINGS</th><th>POLICY VERSION</th><th>REVISION</th><th></th></tr></thead><tbody id="records-body"><tr><td colspan="7" class="empty">Loading audit records…</td></tr></tbody></table></div>
+        <div class="table-footer"><span id="pagination-label">—</span><div><button id="prev" class="page-button" aria-label="Previous page">‹</button><button id="next" class="page-button" aria-label="Next page">›</button></div></div>
+      </section>
+      <section id="reviews" class="card records-card"><div class="records-header"><div><div class="title-row"><h2>Human review queue</h2><span class="count-pill">TENANT-SCOPED</span></div><p>Prioritized review tasks from the authenticated audit service</p></div></div><div class="table-wrap"><table><thead><tr><th>CALL ID</th><th>PRIORITY</th><th>STATUS</th><th>ASSIGNEE</th><th>DISPOSITION</th></tr></thead><tbody id="review-body"><tr><td colspan="5" class="empty">Loading review tasks…</td></tr></tbody></table></div></section>
+      <div class="section-heading perf-heading" id="performance"><div><h2>System performance</h2><p>Measured benchmark results and current data source health</p></div><span class="section-caption">SAVED BENCHMARKS</span></div>
+      <section class="performance-grid"><article class="card perf-card"><div class="card-heading"><div><h3>Processing throughput</h3><p>Largest completed synthetic workload</p></div><span class="card-icon">◷</span></div><div class="big-number"><strong id="throughput">—</strong><span>calls / sec</span></div><div class="perf-detail" id="bench-volume">No benchmark available</div><div class="perf-divider"></div><div class="latency-row"><div><span>P50 LATENCY</span><strong id="p50">—</strong></div><div><span>P95 LATENCY</span><strong id="p95">—</strong></div><div><span>P99 LATENCY</span><strong id="p99">—</strong></div></div></article>
+      <article class="card health-card"><div class="card-heading"><div><h3>System health</h3><p>Available local service checks</p></div><span class="card-icon">♡</span></div><div class="health-line"><span><i class="health-dot" id="health-dot"></i>Audit database</span><strong id="health-status">Checking</strong></div><div class="health-line"><span>Live latency telemetry</span><strong class="muted">Not instrumented</strong></div><div class="health-line"><span>Background workers</span><strong class="muted">Not instrumented</strong></div><div class="health-foot">Benchmark figures are historical, not live traffic.</div></article></section>
+      <section class="card benchmark-card"><div class="card-heading"><div><h3>Benchmark runs</h3><p>Saved synthetic workloads · findings include review signals</p></div><span class="card-icon">▤</span></div><div class="table-wrap"><table><thead><tr><th>VERSION</th><th>CALLS</th><th>CALLS / SEC</th><th>P95</th><th>P99</th><th>PRECISION</th><th>RECALL</th><th>INVARIANT FAILURES</th></tr></thead><tbody id="benchmark-body"><tr><td colspan="8" class="empty">No saved benchmark results.</td></tr></tbody></table></div></section>
+      <footer><span>Sentinel · Voice safety operations</span><span>Local audit data · Optional synthetic simulator</span></footer>
+    </div>
+  </main>
+</div>
+<div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+<aside id="drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="drawer-title"><div class="drawer-head"><div><div class="eyebrow">AUDIT INVESTIGATION</div><h2 id="drawer-title">Call details</h2><p id="drawer-subtitle"></p></div><button id="close-drawer" class="icon-button" aria-label="Close call details">×</button></div><div id="drawer-content" class="drawer-content"></div></aside>
+</body></html>

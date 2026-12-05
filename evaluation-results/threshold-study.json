@@ -1,0 +1,26 @@
+{
+  "purpose": "Exploratory threshold chosen on a hash-grouped subset of the upstream train split, not deployed; scores are not calibrated probabilities.",
+  "fit": 440,
+  "development": 106,
+  "held_out_test": 116,
+  "threshold": -27.997908280000004,
+  "development_results": {
+    "tp": 33,
+    "fp": 15,
+    "tn": 56,
+    "fn": 2,
+    "precision": 0.6875,
+    "recall": 0.9428571428571428,
+    "f1": 0.7951807228915663
+  },
+  "held_out_results": {
+    "tp": 50,
+    "fp": 10,
+    "tn": 46,
+    "fn": 10,
+    "precision": 0.8333333333333334,
+    "recall": 0.8333333333333334,
+    "f1": 0.8333333333333334
+  },
+  "limits": "Domain-mismatched, small dataset; uncertain transcript outcomes still require review. This experiment does not change the bundled classifier."
+}

@@ -1,0 +1,9 @@
+{
+  "records": 64,
+  "policies": 8,
+  "distribution": "4 positive and 4 benign cases per policy",
+  "languages": ["en", "hi-en"],
+  "provenance": "Manually authored unseen evaluation cases added after v1 model selection; synthetic and not human-adjudicated.",
+  "selection_status": "frozen evaluation; not used for training, threshold selection or feature selection",
+  "limitations": "Small challenge evaluation set; labels require independent review before any operational safety claim."
+}

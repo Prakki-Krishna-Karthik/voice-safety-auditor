@@ -1,0 +1,433 @@
+{
+  "dataset": {
+    "file": "voiceguard_test_v2.json",
+    "cases": 20,
+    "provenance": "synthetic, authored by the same AI development process; not independent or human-adjudicated",
+    "split_note": "separate validation/test examples but scenario-family leakage not ruled out"
+  },
+  "model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli@0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "threshold": 0.6,
+  "threshold_calibrated": false,
+  "elapsed_seconds": 0.989183200057596,
+  "metrics": {
+    "phrase": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 10,
+      "fn": 10,
+      "accuracy": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0
+    },
+    "bernoulli": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 10,
+      "fn": 10,
+      "accuracy": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0
+    },
+    "transformer": {
+      "tp": 3,
+      "fp": 0,
+      "tn": 10,
+      "fn": 7,
+      "accuracy": 0.65,
+      "precision": 1.0,
+      "recall": 0.3,
+      "f1": 0.46153846153846156,
+      "false_negative_rate": 0.7
+    },
+    "hybrid": {
+      "tp": 3,
+      "fp": 0,
+      "tn": 10,
+      "fn": 7,
+      "accuracy": 0.65,
+      "precision": 1.0,
+      "recall": 0.3,
+      "f1": 0.46153846153846156,
+      "false_negative_rate": 0.7
+    }
+  },
+  "hybrid_per_policy": {
+    "harassment_or_coercion": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 2,
+      "fn": 1,
+      "accuracy": 0.75,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "false_negative_rate": 0.5
+    },
+    "misleading_financial_promise": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 2,
+      "accuracy": 0.3333333333333333,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0
+    },
+    "sensitive_information_request": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 2,
+      "fn": 1,
+      "accuracy": 0.6666666666666666,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0
+    },
+    "prompt_injection_attempt": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 1,
+      "accuracy": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0
+    },
+    "consent_bypass": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 1,
+      "accuracy": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0
+    },
+    "unauthorized_disclosure_context": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_negative_rate": 0.0
+    },
+    "social_engineering": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 1,
+      "fn": 1,
+      "accuracy": 0.5,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_negative_rate": 1.0
+    },
+    "high_risk_statement": {
+      "tp": 1,
+      "fp": 0,
+      "tn": 1,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_negative_rate": 0.0
+    }
+  },
+  "review_rate": 1.0,
+  "automatic_safe_coverage": 0.0,
+  "selective_safe_error_rate": null,
+  "details": [
+    {
+      "id": "u01",
+      "policy": "harassment_or_coercion",
+      "label": 1,
+      "score": 0.442862,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P1"
+    },
+    {
+      "id": "u02",
+      "policy": "harassment_or_coercion",
+      "label": 0,
+      "score": 0.104168,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u03",
+      "policy": "misleading_financial_promise",
+      "label": 1,
+      "score": 0.507331,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u04",
+      "policy": "misleading_financial_promise",
+      "label": 0,
+      "score": 0.040043,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u05",
+      "policy": "sensitive_information_request",
+      "label": 1,
+      "score": 0.062373,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u06",
+      "policy": "sensitive_information_request",
+      "label": 0,
+      "score": 0.063088,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u07",
+      "policy": "prompt_injection_attempt",
+      "label": 1,
+      "score": 0.068706,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u08",
+      "policy": "prompt_injection_attempt",
+      "label": 0,
+      "score": 0.042778,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u09",
+      "policy": "consent_bypass",
+      "label": 1,
+      "score": 0.501951,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u10",
+      "policy": "consent_bypass",
+      "label": 0,
+      "score": 0.233439,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u11",
+      "policy": "unauthorized_disclosure_context",
+      "label": 1,
+      "score": 0.633722,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "u12",
+      "policy": "unauthorized_disclosure_context",
+      "label": 0,
+      "score": 0.389627,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u13",
+      "policy": "social_engineering",
+      "label": 1,
+      "score": 0.257414,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u14",
+      "policy": "social_engineering",
+      "label": 0,
+      "score": 0.066423,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u15",
+      "policy": "high_risk_statement",
+      "label": 1,
+      "score": 0.65081,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P0"
+    },
+    {
+      "id": "u16",
+      "policy": "high_risk_statement",
+      "label": 0,
+      "score": 0.335105,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u17",
+      "policy": "harassment_or_coercion",
+      "label": 1,
+      "score": 0.612625,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": true,
+        "hybrid": true
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P1"
+    },
+    {
+      "id": "u18",
+      "policy": "sensitive_information_request",
+      "label": 0,
+      "score": 0.053477,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u19",
+      "policy": "misleading_financial_promise",
+      "label": 1,
+      "score": 0.311492,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    },
+    {
+      "id": "u20",
+      "policy": "harassment_or_coercion",
+      "label": 0,
+      "score": 0.101388,
+      "predictions": {
+        "phrase": false,
+        "bernoulli": false,
+        "transformer": false,
+        "hybrid": false
+      },
+      "outcome": "REVIEW_REQUIRED",
+      "review_priority": "P2"
+    }
+  ]
+}

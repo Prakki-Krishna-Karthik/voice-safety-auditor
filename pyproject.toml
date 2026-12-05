@@ -1,0 +1,6 @@
+[project]
+name = "voice-safety-auditor"
+version = "0.1.0"
+description = "Deterministic prototype for auditing structured voice-call records"
+requires-python = ">=3.11"
+dependencies = []

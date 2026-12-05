@@ -1,0 +1,6 @@
+# Optional offline model-training/evaluation dependencies. Runtime inference uses
+# the serialized artifact and does not import scikit-learn.
+joblib==1.6.0
+scikit-learn==1.7.2
+scipy==1.18.1
+threadpoolctl==3.8.0

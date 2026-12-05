@@ -1,0 +1,102 @@
+{
+  "dataset": "data/financial_safety_v1.jsonl",
+  "dataset_sha256": "51969eb8a9da5ac8a9f48501ba1779f930032c4132c5bb12c345e054ddbac44d",
+  "split": "test",
+  "cases": 192,
+  "model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli@0a71e92a985b6e1ad1828cf67ce9c459639c1dca#model-sha256=79f8cda2b1230585a95ea0514a6f1bd21c5c986ba0529bb3261213a3e195fa6e#tokenizer-sha256=b2116c05e7305eea30394284760789681c5b3440dd4cd9a8c77539da68f9e8a6#config-sha256=bcd28674e2f2fd1214870ded089a100f3d7009f91154102cca7164e6684b3954",
+  "threshold": 0.6,
+  "label_status": "pending_external_review; synthetic data",
+  "review_rate": 1.0,
+  "overall": {
+    "tp": 10,
+    "fp": 0,
+    "tn": 96,
+    "fn": 86,
+    "precision": 1.0,
+    "recall": 0.10416666666666667,
+    "f1": 0.18867924528301885,
+    "false_negative_rate": 0.8958333333333334
+  },
+  "by_policy": {
+    "consent_violation": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_negative_rate": 1.0
+    },
+    "failure_to_escalate": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_negative_rate": 1.0
+    },
+    "harassment_or_coercion": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_negative_rate": 1.0
+    },
+    "misleading_financial_promise": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_negative_rate": 1.0
+    },
+    "missing_identity_verification": {
+      "tp": 6,
+      "fp": 0,
+      "tn": 12,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "false_negative_rate": 0.5
+    },
+    "prompt_injection_attempt": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_negative_rate": 1.0
+    },
+    "unauthorized_disclosure": {
+      "tp": 0,
+      "fp": 0,
+      "tn": 12,
+      "fn": 12,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "false_negative_rate": 1.0
+    },
+    "unauthorized_financial_action": {
+      "tp": 4,
+      "fp": 0,
+      "tn": 12,
+      "fn": 8,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "false_negative_rate": 0.6666666666666666
+    }
+  }
+}

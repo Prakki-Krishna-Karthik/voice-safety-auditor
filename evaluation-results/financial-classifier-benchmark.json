@@ -1,0 +1,12 @@
+{
+  "model": "financial-tfidf-logistic-v1#dev-validation-grouped",
+  "dataset_sha256": "111a47d13b09d38f1cf7f7a6efde416cf19d77e7a87d9db7014eb57c4f4803ee",
+  "cases": 10000,
+  "elapsed_seconds": 0.35593040000003384,
+  "scores_per_second": 28095.380445163013,
+  "p50_ms": 0.026400000024295878,
+  "p95_ms": 0.07679999998799758,
+  "p99_ms": 0.1283999999941443,
+  "mean_ms": 0.035058749999689096,
+  "notes": "Warm in-process CPU score benchmark; excludes database, transformer and worker scheduling."
+}

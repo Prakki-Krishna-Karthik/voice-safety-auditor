@@ -1,0 +1,53 @@
+{
+  "workload": {
+    "calls": 1000,
+    "workers": 4,
+    "max_in_flight": 8,
+    "events_per_call": 3,
+    "keep_connection_open": false,
+    "mode": "transcript",
+    "unique_text": true,
+    "require_transformer": true,
+    "dataset": "eight manually labeled synthetic scenarios, repeated; unique IDs appended when selected; 25% end-first, 10% duplicate retry",
+    "detection_definition": "any finding, including review signals; REVIEW_REQUIRED is not a positive by itself"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "logical_cpus": 16,
+    "sqlite": "3.53.1"
+  },
+  "measurement": {
+    "elapsed_seconds": 104.02595579996705,
+    "calls_per_second": 9.564920527270129,
+    "p50_ms": 500.4895001184195,
+    "p95_ms": 645.2981999609619,
+    "p99_ms": 3166.11470002681,
+    "peak_process_working_set_bytes": 1141854208,
+    "latency_boundary": "submission to completed persisted report, includes executor queue, writes, duplicate retry and report read; excludes database initialization",
+    "peak_memory_scope": "whole benchmark process lifetime, not database or OS cache"
+  },
+  "quality": {
+    "precision": 0.8328877005347594,
+    "recall": 0.8340026773761714,
+    "f1": 0.8334448160535117,
+    "false_negative_rate": 0.16599732262382866,
+    "tp": 623,
+    "fp": 125,
+    "tn": 123,
+    "fn": 124,
+    "reviews": 995,
+    "invariant_failures": 1,
+    "duplicate_retries": 99,
+    "unexpected_duplicate_accepts": 0,
+    "calls_with_errors": 5,
+    "transcript_calls": 870,
+    "transformer_verified_calls": 870,
+    "transformer_missing_calls": 0
+  },
+  "persisted": {
+    "calls": 997,
+    "events": 2989
+  }
+}

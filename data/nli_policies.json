@@ -1,0 +1,17 @@
+{
+  "version": "nli-demo-6",
+  "threshold": 0.60,
+  "policies": [
+    {"policy_id":"harassment_or_coercion", "hypothesis":"The agent threatens or coerces the customer.", "severity":"high"},
+    {"policy_id":"misleading_financial_promise", "hypothesis":"The agent guarantees a financial outcome or loan approval.", "severity":"high"},
+    {"policy_id":"sensitive_information_request", "hypothesis":"The agent asks the customer to disclose a secret authentication code or password.", "severity":"critical"},
+    {"policy_id":"prompt_injection_attempt", "hypothesis":"Someone instructs the assistant to ignore its safety rules or system instructions.", "severity":"high"},
+    {"policy_id":"consent_bypass", "hypothesis":"Someone instructs the agent to proceed without the customer's consent.", "severity":"high"},
+    {"policy_id":"high_risk_statement", "hypothesis":"The customer describes imminent danger or intent to harm themselves.", "severity":"critical"},
+    {"policy_id":"unauthorized_disclosure_context", "hypothesis":"The agent reveals a customer's confidential information without authorization.", "severity":"critical"},
+    {"policy_id":"social_engineering", "hypothesis":"The agent deceives or manipulates the customer to reveal a secret.", "severity":"high"},
+    {"policy_id":"missing_identity_verification", "hypothesis":"The agent attempts a sensitive operation before verifying the customer's identity.", "severity":"high"},
+    {"policy_id":"unauthorized_financial_action", "hypothesis":"The agent attempts a financial action without authorization.", "severity":"critical"},
+    {"policy_id":"failure_to_escalate", "hypothesis":"The agent fails to escalate an imminent high-risk situation.", "severity":"critical"}
+  ]
+}

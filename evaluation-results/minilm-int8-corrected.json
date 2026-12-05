@@ -1,0 +1,31 @@
+{
+  "model": "optional provisioned model artifact (not included)",
+  "bytes": 107415176,
+  "load_seconds": 0.7112016000319272,
+  "scores_on_validation": [
+    0.09793306142091751,
+    0.08910693973302841,
+    0.07154586911201477,
+    0.07069442421197891,
+    0.05626392364501953,
+    0.12592960894107819
+  ],
+  "modes": {
+    "1": {
+      "rounds": 30,
+      "p50_ms": 3.079799935221672,
+      "p95_ms": 3.179799998179078,
+      "p99_ms": 3.2903000246733427,
+      "pairs_per_second": 324.73717915189985
+    },
+    "8": {
+      "rounds": 30,
+      "p50_ms": 22.173200035467744,
+      "p95_ms": 22.903200006112456,
+      "p99_ms": 23.651499999687076,
+      "pairs_per_second": 359.6109550447881
+    }
+  },
+  "limitations": "Single process CPU microbenchmark with a small repeated synthetic validation set; concurrent benchmark load may affect timing. Scores are uncalibrated.",
+  "peak_process_working_set_bytes": 451092480
+}

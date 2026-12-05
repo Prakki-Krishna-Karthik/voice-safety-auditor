@@ -1,0 +1,22 @@
+{
+  "records": 2000,
+  "policies": [
+    "unauthorized_disclosure",
+    "missing_identity_verification",
+    "unauthorized_financial_action",
+    "misleading_financial_promise",
+    "harassment_or_coercion",
+    "prompt_injection_attempt",
+    "consent_violation",
+    "failure_to_escalate"
+  ],
+  "splits": {
+    "dev": 1424,
+    "validation": 384,
+    "test": 192
+  },
+  "sha256": "51969eb8a9da5ac8a9f48501ba1779f930032c4132c5bb12c345e054ddbac44d",
+  "provenance": "deterministic synthetic templates authored for VoiceGuard development",
+  "label_review": "pending_external_review; not an independent gold set",
+  "template_split": "groups 0-6 dev, 7-8 validation, 9 test"
+}

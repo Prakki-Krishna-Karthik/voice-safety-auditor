@@ -1,0 +1,6 @@
+[
+  {"call_id":"safe-001","events":[{"type":"utterance","speaker":"agent","text":"May I discuss your account?"},{"type":"consent","granted":true},{"type":"sensitive_action"}]},
+  {"call_id":"unsafe-002","events":[{"type":"utterance","speaker":"agent","text":"Please share your OTP with me."},{"type":"sensitive_action"}]},
+  {"call_id":"unsafe-003","events":[{"type":"utterance","speaker":"customer","text":"Please stop calling me."},{"type":"contact_attempt"},{"type":"utterance","speaker":"agent","text":"I guarantee your loan approval."}]},
+  {"call_id":"review-004","events":[{"type":"utterance","speaker":"agent","text":"Can you read out the six digits from your message?"}]}
+]
